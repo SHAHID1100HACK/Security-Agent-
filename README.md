@@ -35,6 +35,9 @@ Context Switching: It effectively simulates having a Senior Pentester and a Seni
 
 Privacy & Speed: It runs locally on my machine using ChromaDB for memory, so my data stays private, but it connects to Gemini Flash for lightning-fast inference.
 
+
+<img width="1920" height="1080" alt="Screenshot from 2025-12-24 01-50-30" src="https://github.com/user-attachments/assets/464fcfaa-69a7-4e74-8df7-fc9023a85516" />
+
 🛠️ The Tech Stack
 
 I built this from scratch using:
